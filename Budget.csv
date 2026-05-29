@@ -1,0 +1,4 @@
+id,type,amount,category,date,description
+1,income,10000.0,Lön,2026-04-17,Inkomst från heltids job
+2,expense,5.0,Inköp,2026-04-17,Inköp av tuggummi
+3,expense,100.0,Skuld, 2025-07-24,Betalning av skuld
